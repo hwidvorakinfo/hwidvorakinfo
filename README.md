@@ -1,5 +1,3 @@
 - 👋 Hi, I’m @hwidvorakinfo
-- 👀 I’m interested in embedded electronics
-- 🌱 I’m currently learning ML
-- 💞️ I’m looking to collaborate on mobile app programming
+- 👀 I’m a Hardware Design engineer
 - 📫 How to reach me hw@idvorak.info
