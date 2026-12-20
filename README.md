@@ -1,3 +1,4 @@
 - 👋 Hi, I’m @hwidvorakinfo
 - 👀 I’m a Hardware Design engineer
 - 📫 How to reach me hw@idvorak.info
+- 👥 https://www.linkedin.com/in/petr-dvorak-hw/
